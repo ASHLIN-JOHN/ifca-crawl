@@ -58,9 +58,14 @@ class EnhancedDownloader:
             if force_redownload:
                 documents_to_download = all_documents
                 self.logger.info("Force redownload enabled - will download all documents")
+                results['already_downloaded'] = 0
             else:
-                documents_to_download = self.storage.find_new_documents(all_documents)
-                results['already_downloaded'] = len(all_documents) - len(documents_to_download)
+                new_documents = self.storage.find_new_documents(all_documents)
+                # For "Download All" we want to show existing files too
+                results['already_downloaded'] = len(all_documents) - len(new_documents)
+                
+                # Always try to download, but prioritize new ones
+                documents_to_download = new_documents if new_documents else []
             
             results['new_documents'] = len(documents_to_download)
             

@@ -399,15 +399,14 @@
                 const result = await response.json();
                 
                 if (result.success) {
-                    const info = `Downloaded ${result.results.successful_downloads} documents. Excel report generated.`;
                     document.getElementById('last-check-info').innerHTML = 
-                        `Last comprehensive download: ${new Date().toLocaleString()} - Found ${result.results.total_found} total, ${result.results.successful_downloads} downloaded, ${result.results.failed_downloads} failed`;
+                        `Last comprehensive download: ${new Date().toLocaleString()} - Found ${result.results.total_found} total, ${result.results.already_downloaded} already available, ${result.results.successful_downloads} newly downloaded`;
                     
                     // Refresh stats and documents
                     await refreshStats();
                     await loadDocuments();
                     
-                    alert(`Comprehensive download completed! ${info}`);
+                    alert(result.message);
                 } else {
                     alert(`Error: ${result.error}`);
                 }

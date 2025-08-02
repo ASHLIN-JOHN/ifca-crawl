@@ -193,10 +193,21 @@ def api_download_all():
         # Start comprehensive download
         results = enhanced_downloader.download_all_documents(force_redownload)
         
+        # Create a more informative message
+        if results['successful_downloads'] > 0:
+            message = f"Downloaded {results['successful_downloads']} new documents successfully!"
+        elif results['already_downloaded'] > 0:
+            message = f"All {results['already_downloaded']} documents are already downloaded and up-to-date!"
+        else:
+            message = "No documents found to download."
+        
+        if results['excel_report']:
+            message += " Excel report updated with latest data."
+        
         return jsonify({
             'success': True, 
             'results': results,
-            'message': f"Downloaded {results['successful_downloads']} documents, Excel report generated"
+            'message': message
         })
         
     except Exception as e:
