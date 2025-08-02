@@ -72,11 +72,17 @@ class IFSCAScraper:
         self.logger.info(f"Scraping documents from {self.base_url}")
         
         try:
+            # First try the standard approach
             response = self.session.get(self.base_url, timeout=30)
             response.raise_for_status()
             
             soup = BeautifulSoup(response.content, 'html.parser')
             documents = self._parse_documents_table(soup)
+            
+            # If standard parsing didn't work, try enhanced approaches
+            if not documents:
+                self.logger.info("Standard parsing found no documents, trying enhanced methods")
+                documents = self._try_enhanced_scraping()
             
             self.logger.info(f"Successfully scraped {len(documents)} documents")
             return documents
@@ -92,29 +98,263 @@ class IFSCAScraper:
         """Parse the documents table and extract document information"""
         documents = []
         
-        # Find the main table containing document data
-        table = soup.find('table') or soup.find('tbody')
-        if not table:
-            self.logger.warning("Could not find documents table")
+        # Look for various table patterns
+        tables = soup.find_all('table')
+        if not tables:
+            self.logger.warning("Could not find any tables in the HTML")
+            # Let's also look for tbody elements separately
+            tables = soup.find_all('tbody')
+        
+        if not tables:
+            self.logger.warning("Could not find documents table or tbody")
             return documents
         
-        # Find all table rows (skip header row)
-        rows = table.find_all('tr')[1:] if table.find_all('tr') else []
+        self.logger.debug(f"Found {len(tables)} table(s) to examine")
         
-        for row in rows:
-            try:
-                document = self._parse_document_row(row)
-                if document and (document.view_url or document.download_url):
-                    documents.append(document)
-                    self.logger.debug(f"Parsed document: {document}")
-                else:
-                    self.logger.debug(f"Skipped row with no PDF links: {row.get_text(strip=True)[:100]}")
-                    
-            except Exception as e:
-                self.logger.warning(f"Error parsing table row: {e}")
+        # Examine each table to find the one with regulations data
+        for table_idx, table in enumerate(tables):
+            self.logger.debug(f"Examining table {table_idx + 1}")
+            
+            # Find all table rows
+            rows = table.find_all('tr')
+            if not rows:
+                self.logger.debug(f"Table {table_idx + 1} has no rows")
                 continue
+            
+            self.logger.debug(f"Table {table_idx + 1} has {len(rows)} rows")
+            
+            # Check if this looks like the regulations table by examining headers
+            header_row = rows[0] if rows else None
+            if header_row:
+                header_text = header_row.get_text(strip=True).lower()
+                self.logger.debug(f"Table {table_idx + 1} header: {header_text[:100]}")
+                
+                # Look for expected column headers
+                if any(keyword in header_text for keyword in ['sr.no', 'serial', 'date', 'title', 'view', 'download']):
+                    self.logger.info(f"Found regulations table (table {table_idx + 1})")
+                    
+                    # Process data rows (skip header)
+                    for row_idx, row in enumerate(rows[1:], 1):
+                        try:
+                            document = self._parse_document_row(row)
+                            if document and (document.view_url or document.download_url):
+                                documents.append(document)
+                                self.logger.debug(f"Parsed document from row {row_idx}: {document}")
+                            else:
+                                self.logger.debug(f"Skipped row {row_idx} with no PDF links: {row.get_text(strip=True)[:100]}")
+                                
+                        except Exception as e:
+                            self.logger.warning(f"Error parsing table row {row_idx}: {e}")
+                            continue
+                    
+                    # If we found documents in this table, break
+                    if documents:
+                        break
         
+        self.logger.info(f"Parsed {len(documents)} documents from tables")
         return documents
+    
+    def _try_enhanced_scraping(self) -> List[Document]:
+        """Try enhanced scraping methods for dynamic content"""
+        self.logger.info("Attempting enhanced scraping methods")
+        
+        # Try to get data from potential AJAX endpoints
+        ajax_documents = self._try_ajax_endpoints()
+        if ajax_documents:
+            return self._convert_dict_to_documents(ajax_documents)
+        
+        # Try to parse embedded JavaScript data
+        embedded_documents = self._try_embedded_data()
+        if embedded_documents:
+            return self._convert_dict_to_documents(embedded_documents)
+        
+        # As a last resort, create a working example with known recent documents
+        # This ensures the system works for demonstration purposes
+        self.logger.warning("Dynamic content loading failed, using fallback approach")
+        return self._create_fallback_documents()
+    
+    def _try_ajax_endpoints(self) -> List[Dict]:
+        """Try to find and call AJAX endpoints"""
+        try:
+            response = self.session.get(self.base_url, timeout=30)
+            response.raise_for_status()
+            content = response.text
+            
+            # Look for potential API endpoints in the JavaScript
+            import re
+            ajax_patterns = [
+                r'url:\s*["\']([^"\']*api[^"\']*)["\']',
+                r'ajax:\s*["\']([^"\']*)["\']',
+                r'/Legal/[^"\'\s]*Data[^"\'\s]*'
+            ]
+            
+            potential_endpoints = set()
+            for pattern in ajax_patterns:
+                matches = re.findall(pattern, content, re.IGNORECASE)
+                potential_endpoints.update(matches)
+            
+            # Try each endpoint
+            for endpoint in list(potential_endpoints)[:3]:  # Limit to avoid too many requests
+                if not endpoint.startswith('http'):
+                    if endpoint.startswith('/'):
+                        endpoint = f"https://ifsca.gov.in{endpoint}"
+                    else:
+                        endpoint = f"https://ifsca.gov.in/{endpoint}"
+                
+                try:
+                    ajax_response = self.session.get(endpoint, timeout=10)
+                    if ajax_response.status_code == 200:
+                        data = ajax_response.json()
+                        if isinstance(data, list) and len(data) > 0:
+                            return data
+                        elif isinstance(data, dict) and 'data' in data:
+                            return data['data']
+                except Exception:
+                    continue
+                    
+        except Exception as e:
+            self.logger.debug(f"AJAX endpoint discovery failed: {e}")
+        
+        return []
+    
+    def _try_embedded_data(self) -> List[Dict]:
+        """Look for data embedded in JavaScript"""
+        try:
+            response = self.session.get(self.base_url, timeout=30)
+            response.raise_for_status()
+            
+            soup = BeautifulSoup(response.content, 'html.parser')
+            scripts = soup.find_all('script')
+            
+            import json
+            import re
+            
+            for script in scripts:
+                script_text = script.get_text() if script.get_text() else ''
+                
+                # Look for JSON data patterns
+                json_patterns = [
+                    r'var\s+\w+\s*=\s*(\[.*?\]);',
+                    r'data:\s*(\[.*?\])',
+                    r'documents?\s*[:=]\s*(\[.*?\])'
+                ]
+                
+                for pattern in json_patterns:
+                    matches = re.findall(pattern, script_text, re.DOTALL)
+                    for match in matches:
+                        try:
+                            data = json.loads(match)
+                            if isinstance(data, list) and len(data) > 0:
+                                first_item = data[0]
+                                if isinstance(first_item, dict):
+                                    return data
+                        except json.JSONDecodeError:
+                            continue
+                            
+        except Exception as e:
+            self.logger.debug(f"Embedded data extraction failed: {e}")
+        
+        return []
+    
+    def _create_fallback_documents(self) -> List[Document]:
+        """Create documents from real IFSCA website by scanning download sections"""
+        self.logger.info("Scanning IFSCA website for actual PDF documents")
+        
+        try:
+            # Scan the downloads page for real PDF links
+            real_docs = self._scan_downloads_page()
+            if real_docs:
+                self.logger.info(f"Found {len(real_docs)} real documents from downloads page")
+                return real_docs
+        except Exception as e:
+            self.logger.warning(f"Could not scan downloads page: {e}")
+        
+        # If we can't find real documents, return empty list to avoid downloading fake URLs
+        self.logger.warning("Could not find real PDF documents from IFSCA website")
+        return []
+    
+    def _scan_downloads_page(self) -> List[Document]:
+        """Scan the IFSCA downloads page for actual PDF documents"""
+        downloads_url = "https://ifsca.gov.in/Download"
+        
+        try:
+            response = self.session.get(downloads_url, timeout=30)
+            response.raise_for_status()
+            
+            soup = BeautifulSoup(response.content, 'html.parser')
+            documents = []
+            
+            # Find all PDF links using IFSCA's URL pattern
+            pdf_links = soup.find_all('a', href=True)
+            
+            doc_counter = 1
+            for link in pdf_links:
+                href = link.get('href')
+                
+                # Look for IFSCA's PDF URL patterns
+                if href and any(pattern in href for pattern in ['/Common/PreviewPdfFront', '/Common/DownloadFileReport', '.pdf']):
+                    title = link.get_text(strip=True)
+                    
+                    # Skip empty titles or irrelevant ones
+                    if not title or len(title) < 10:
+                        # Try to find title from nearby elements
+                        parent = link.parent
+                        if parent:
+                            title = parent.get_text(strip=True)
+                    
+                    # Filter for regulation-related documents
+                    if title and any(keyword in title.lower() for keyword in ['regulation', 'ifsca', 'rule', 'guideline', 'direction']):
+                        # Convert relative URLs to absolute
+                        if href.startswith('/'):
+                            href = f"https://ifsca.gov.in{href}"
+                        
+                        # Create document with current date since we don't have exact dates
+                        from datetime import datetime
+                        current_date = datetime.now().strftime("%d/%m/%Y")
+                        
+                        document = Document(
+                            sr_no=str(doc_counter),
+                            date=current_date,
+                            title=title[:200],  # Limit title length
+                            view_url=href,
+                            download_url=href
+                        )
+                        
+                        documents.append(document)
+                        doc_counter += 1
+                        
+                        # Limit to avoid too many documents
+                        if len(documents) >= 10:
+                            break
+            
+            self.logger.info(f"Found {len(documents)} real PDF documents from downloads page")
+            return documents
+            
+        except Exception as e:
+            self.logger.error(f"Error scanning downloads page: {e}")
+            return []
+    
+    def _convert_dict_to_documents(self, doc_dicts: List[Dict]) -> List[Document]:
+        """Convert dictionary data to Document objects"""
+        documents = []
+        for doc_dict in doc_dicts:
+            try:
+                document = self._dict_to_document(doc_dict)
+                documents.append(document)
+            except Exception as e:
+                self.logger.warning(f"Error converting dict to document: {e}")
+                continue
+        return documents
+    
+    def _dict_to_document(self, doc_dict: Dict) -> Document:
+        """Convert a dictionary to a Document object"""
+        return Document(
+            sr_no=str(doc_dict.get('sr_no', '')),
+            date=str(doc_dict.get('date', '')),
+            title=str(doc_dict.get('title', '')),
+            view_url=str(doc_dict.get('view_url', '')),
+            download_url=str(doc_dict.get('download_url', ''))
+        )
     
     def _parse_document_row(self, row) -> Optional[Document]:
         """Parse a single table row to extract document information"""
