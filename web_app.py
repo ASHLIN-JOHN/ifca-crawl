@@ -17,6 +17,8 @@ from storage import DocumentStorage
 from scraper import IFSCAScraper
 from downloader import PDFDownloader
 from notifier import NotificationService
+from enhanced_downloader import EnhancedDownloader
+from excel_reporter import ExcelReporter
 
 app = Flask(__name__)
 app.config['SECRET_KEY'] = 'ifsca-monitor-secret-key'
@@ -177,6 +179,62 @@ def api_stop_monitoring():
     
     monitoring_active = False
     return jsonify({'success': True, 'message': 'Monitoring stopped'})
+
+@app.route('/api/download-all', methods=['POST'])
+def api_download_all():
+    """API endpoint to download all documents (old and new)"""
+    try:
+        config = Config()
+        enhanced_downloader = EnhancedDownloader(config)
+        
+        # Get force_redownload parameter
+        force_redownload = request.json.get('force_redownload', False) if request.is_json else False
+        
+        # Start comprehensive download
+        results = enhanced_downloader.download_all_documents(force_redownload)
+        
+        return jsonify({
+            'success': True, 
+            'results': results,
+            'message': f"Downloaded {results['successful_downloads']} documents, Excel report generated"
+        })
+        
+    except Exception as e:
+        return jsonify({'success': False, 'error': str(e)}), 500
+
+@app.route('/api/generate-excel', methods=['POST'])
+def api_generate_excel():
+    """API endpoint to generate Excel report"""
+    try:
+        config = Config()
+        excel_reporter = ExcelReporter(config)
+        
+        report_path = excel_reporter.generate_download_report()
+        
+        return jsonify({
+            'success': True,
+            'report_path': report_path,
+            'message': 'Excel report generated successfully'
+        })
+        
+    except Exception as e:
+        return jsonify({'success': False, 'error': str(e)}), 500
+
+@app.route('/download-excel')
+def download_excel():
+    """Download the latest Excel report"""
+    try:
+        config = Config()
+        excel_reporter = ExcelReporter(config)
+        
+        report_path = excel_reporter.get_latest_report_path()
+        if report_path and Path(report_path).exists():
+            return send_file(report_path, as_attachment=True)
+        else:
+            return "No Excel report found. Generate one first.", 404
+            
+    except Exception as e:
+        return f"Error: {str(e)}", 500
 
 @app.route('/download/<path:filename>')
 def download_file(filename):

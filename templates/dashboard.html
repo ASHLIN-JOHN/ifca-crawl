@@ -114,6 +114,21 @@
             background: #c0392b;
         }
         
+        .download-excel-btn {
+            background: #27ae60;
+            color: white;
+            text-decoration: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: background 0.3s;
+        }
+        
+        .download-excel-btn:hover {
+            background: #219a52;
+            color: white;
+        }
+        
         .status-indicator {
             display: inline-block;
             width: 12px;
@@ -253,11 +268,14 @@
             <h2>System Control</h2>
             <div class="controls">
                 <button onclick="checkNow()" id="check-btn">Check for New Documents</button>
+                <button onclick="downloadAll()" id="download-all-btn">Download All Documents (Old + New)</button>
+                <button onclick="generateExcel()" id="excel-btn">Generate Excel Report</button>
                 <button onclick="toggleMonitoring()" id="monitoring-btn">
                     <span class="status-indicator" id="monitoring-status"></span>
                     <span id="monitoring-text">Start Monitoring</span>
                 </button>
                 <button onclick="refreshPage()">Refresh Dashboard</button>
+                <a href="/download-excel" class="download-excel-btn">📊 Download Latest Excel Report</a>
             </div>
             
             <div class="last-check" id="last-check-info">
@@ -364,6 +382,66 @@
             
             checkBtn.disabled = false;
             checkBtn.textContent = 'Check for New Documents';
+        }
+        
+        // Download all documents (old and new)
+        async function downloadAll() {
+            const downloadBtn = document.getElementById('download-all-btn');
+            downloadBtn.disabled = true;
+            downloadBtn.textContent = 'Downloading All Documents...';
+            
+            try {
+                const response = await fetch('/api/download-all', { 
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ force_redownload: false })
+                });
+                const result = await response.json();
+                
+                if (result.success) {
+                    const info = `Downloaded ${result.results.successful_downloads} documents. Excel report generated.`;
+                    document.getElementById('last-check-info').innerHTML = 
+                        `Last comprehensive download: ${new Date().toLocaleString()} - Found ${result.results.total_found} total, ${result.results.successful_downloads} downloaded, ${result.results.failed_downloads} failed`;
+                    
+                    // Refresh stats and documents
+                    await refreshStats();
+                    await loadDocuments();
+                    
+                    alert(`Comprehensive download completed! ${info}`);
+                } else {
+                    alert(`Error: ${result.error}`);
+                }
+            } catch (error) {
+                alert('Error downloading documents');
+                console.error(error);
+            }
+            
+            downloadBtn.disabled = false;
+            downloadBtn.textContent = 'Download All Documents (Old + New)';
+        }
+        
+        // Generate Excel report
+        async function generateExcel() {
+            const excelBtn = document.getElementById('excel-btn');
+            excelBtn.disabled = true;
+            excelBtn.textContent = 'Generating Excel...';
+            
+            try {
+                const response = await fetch('/api/generate-excel', { method: 'POST' });
+                const result = await response.json();
+                
+                if (result.success) {
+                    alert(`Excel report generated successfully! You can download it using the green button above.`);
+                } else {
+                    alert(`Error: ${result.error}`);
+                }
+            } catch (error) {
+                alert('Error generating Excel report');
+                console.error(error);
+            }
+            
+            excelBtn.disabled = false;
+            excelBtn.textContent = 'Generate Excel Report';
         }
         
         // Toggle monitoring
