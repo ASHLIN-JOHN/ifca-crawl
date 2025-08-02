@@ -1,0 +1,827 @@
+2025-08-02 16:29:48,545 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 16:29:48,546 - notifier - WARNING - Desktop notifications requested but plyer not available
+2025-08-02 16:29:48,546 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 16:29:48,546 - __main__ - INFO - Starting document check...
+2025-08-02 16:29:48,546 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 16:29:52,056 - scraper - INFO - Successfully scraped 0 documents
+2025-08-02 16:29:52,056 - __main__ - INFO - Found 0 documents on website
+2025-08-02 16:29:52,057 - storage - INFO - Found 0 new documents out of 0 total
+2025-08-02 16:29:52,057 - __main__ - INFO - Found 0 new documents
+2025-08-02 16:29:52,057 - __main__ - INFO - No new documents found
+2025-08-02 16:30:08,039 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 16:30:08,040 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 16:30:08,040 - __main__ - INFO - Starting document check...
+2025-08-02 16:30:08,040 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 16:30:10,798 - scraper - INFO - Successfully scraped 0 documents
+2025-08-02 16:30:10,799 - __main__ - INFO - Found 0 documents on website
+2025-08-02 16:30:10,799 - storage - INFO - Found 0 new documents out of 0 total
+2025-08-02 16:30:10,799 - __main__ - INFO - Found 0 new documents
+2025-08-02 16:30:10,799 - __main__ - INFO - No new documents found
+2025-08-02 16:30:29,190 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 16:30:29,191 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 16:30:29,191 - __main__ - INFO - Starting document check...
+2025-08-02 16:30:29,191 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 16:30:29,256 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 16:30:29,256 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 16:30:29,256 - __main__ - INFO - Starting document check...
+2025-08-02 16:30:29,256 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 16:30:31,960 - scraper - INFO - Successfully scraped 0 documents
+2025-08-02 16:30:31,961 - __main__ - INFO - Found 0 documents on website
+2025-08-02 16:30:31,961 - storage - INFO - Found 0 new documents out of 0 total
+2025-08-02 16:30:31,962 - __main__ - INFO - Found 0 new documents
+2025-08-02 16:30:31,962 - __main__ - INFO - No new documents found
+2025-08-02 16:30:31,985 - scraper - INFO - Successfully scraped 0 documents
+2025-08-02 16:30:31,985 - __main__ - INFO - Found 0 documents on website
+2025-08-02 16:30:31,986 - storage - INFO - Found 0 new documents out of 0 total
+2025-08-02 16:30:31,986 - __main__ - INFO - Found 0 new documents
+2025-08-02 16:30:31,986 - __main__ - INFO - No new documents found
+2025-08-02 16:33:50,360 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 16:33:50,360 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 16:33:50,360 - __main__ - INFO - Starting document check...
+2025-08-02 16:33:50,361 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 16:33:50,626 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 16:33:50,627 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 16:33:50,627 - __main__ - INFO - Starting document check...
+2025-08-02 16:33:50,627 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 16:33:52,624 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 16:33:52,624 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 16:33:52,624 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 16:33:52,624 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 16:33:52,968 - scraper - DEBUG - Found 1 table(s) to examine
+2025-08-02 16:33:52,968 - scraper - DEBUG - Examining table 1
+2025-08-02 16:33:52,968 - scraper - DEBUG - Table 1 has 1 rows
+2025-08-02 16:33:52,968 - scraper - DEBUG - Table 1 header: sr.no.datetitleviewdownload
+2025-08-02 16:33:52,968 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 16:33:52,968 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 16:33:52,968 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 16:33:52,968 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 16:33:54,456 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 16:33:54,457 - scraper - INFO - Using fallback approach with 5 recent documents
+2025-08-02 16:33:54,459 - scraper - INFO - Successfully scraped 5 documents
+2025-08-02 16:33:54,459 - __main__ - INFO - Found 5 documents on website
+2025-08-02 16:33:54,459 - storage - INFO - Found 5 new documents out of 5 total
+2025-08-02 16:33:54,459 - __main__ - INFO - Found 5 new documents
+2025-08-02 16:33:54,459 - downloader - INFO - Starting download of 5 documents using 5 workers
+2025-08-02 16:33:54,583 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 16:33:54,584 - scraper - INFO - Using fallback approach with 5 recent documents
+2025-08-02 16:33:54,586 - scraper - INFO - Successfully scraped 5 documents
+2025-08-02 16:33:54,586 - __main__ - INFO - Found 5 documents on website
+2025-08-02 16:33:54,586 - storage - DEBUG - Found new document: Document(sr_no=65, title=IFSCA (Capital Market Intermediaries) Regulations,...)
+2025-08-02 16:33:54,586 - storage - DEBUG - Found new document: Document(sr_no=64, title=IFSCA (KYC Registration Agency) Regulations, 2025...)
+2025-08-02 16:33:54,586 - storage - DEBUG - Found new document: Document(sr_no=63, title=Consolidated IFSCA (Registration of Factors and Re...)
+2025-08-02 16:33:54,587 - storage - DEBUG - Found new document: Document(sr_no=62, title=Corrigendum to IFSCA (Registration of Factors and ...)
+2025-08-02 16:33:54,587 - storage - DEBUG - Found new document: Document(sr_no=61, title=IFSCA (Fund Management) Regulations, 2025...)
+2025-08-02 16:33:54,587 - storage - INFO - Found 5 new documents out of 5 total
+2025-08-02 16:33:54,587 - __main__ - INFO - Found 5 new documents
+2025-08-02 16:33:54,587 - downloader - INFO - Starting download of 5 documents using 5 workers
+2025-08-02 16:33:54,587 - downloader - DEBUG - Downloading from: https://ifsca.gov.in/Docs/Regulations/2025/CMI_Regulations_2025.pdf
+2025-08-02 16:33:54,590 - downloader - DEBUG - Downloading from: https://ifsca.gov.in/Docs/Regulations/2025/KYC_Registration_Agency_Regulations_2025.pdf
+2025-08-02 16:33:54,590 - downloader - DEBUG - Downloading from: https://ifsca.gov.in/Docs/Regulations/2025/Consolidated_Factors_Registration_Regulations.pdf
+2025-08-02 16:33:54,590 - downloader - DEBUG - Downloading from: https://ifsca.gov.in/Docs/Regulations/2024/Corrigendum_Factors_Registration_Regulations_2024.pdf
+2025-08-02 16:33:54,595 - downloader - DEBUG - Downloading from: https://ifsca.gov.in/Docs/Regulations/2025/Fund_Management_Regulations_2025.pdf
+2025-08-02 16:33:55,562 - downloader - ERROR - Network error downloading Consolidated IFSCA (Registration of Factors and Registration of Assignment of Receivables) Regulations: 404 Client Error: Not Found for url: https://ifsca.gov.in/Docs/Regulations/2025/Consolidated_Factors_Registration_Regulations.pdf
+2025-08-02 16:33:55,563 - downloader - WARNING - ✗ Failed: Consolidated IFSCA (Registration of Factors and Registration...
+2025-08-02 16:33:55,627 - downloader - ERROR - Network error downloading IFSCA (Fund Management) Regulations, 2025: 404 Client Error: Not Found for url: https://ifsca.gov.in/Docs/Regulations/2025/Fund_Management_Regulations_2025.pdf
+2025-08-02 16:33:55,628 - downloader - WARNING - ✗ Failed: IFSCA (Fund Management) Regulations, 2025...
+2025-08-02 16:33:55,629 - downloader - ERROR - Network error downloading IFSCA (Capital Market Intermediaries) Regulations, 2025: 404 Client Error: Not Found for url: https://ifsca.gov.in/Docs/Regulations/2025/CMI_Regulations_2025.pdf
+2025-08-02 16:33:55,630 - downloader - WARNING - ✗ Failed: IFSCA (Capital Market Intermediaries) Regulations, 2025...
+2025-08-02 16:33:55,642 - downloader - ERROR - Network error downloading Corrigendum to IFSCA (Registration of Factors and Registration of Assignment of Receivables) Regulations, 2024: 404 Client Error: Not Found for url: https://ifsca.gov.in/Docs/Regulations/2024/Corrigendum_Factors_Registration_Regulations_2024.pdf
+2025-08-02 16:33:55,643 - downloader - WARNING - ✗ Failed: Corrigendum to IFSCA (Registration of Factors and Registrati...
+2025-08-02 16:33:55,685 - downloader - ERROR - Network error downloading IFSCA (KYC Registration Agency) Regulations, 2025: 404 Client Error: Not Found for url: https://ifsca.gov.in/Docs/Regulations/2025/KYC_Registration_Agency_Regulations_2025.pdf
+2025-08-02 16:33:55,688 - downloader - WARNING - ✗ Failed: IFSCA (KYC Registration Agency) Regulations, 2025...
+2025-08-02 16:33:55,689 - downloader - INFO - Download completed: 0/5 successful
+2025-08-02 16:33:55,690 - __main__ - WARNING - Failed to download 5 documents
+2025-08-02 16:33:55,697 - notifier - ERROR - Failed to send desktop notification: No usable implementation found!
+2025-08-02 16:33:55,697 - notifier - ERROR - Sent error notification: Failed to download 5 documents
+2025-08-02 16:33:55,707 - downloader - ERROR - Network error downloading Corrigendum to IFSCA (Registration of Factors and Registration of Assignment of Receivables) Regulations, 2024: 404 Client Error: Not Found for url: https://ifsca.gov.in/Docs/Regulations/2024/Corrigendum_Factors_Registration_Regulations_2024.pdf
+2025-08-02 16:33:55,708 - downloader - WARNING - ✗ Failed: Corrigendum to IFSCA (Registration of Factors and Registrati...
+2025-08-02 16:33:55,730 - downloader - ERROR - Network error downloading Consolidated IFSCA (Registration of Factors and Registration of Assignment of Receivables) Regulations: 404 Client Error: Not Found for url: https://ifsca.gov.in/Docs/Regulations/2025/Consolidated_Factors_Registration_Regulations.pdf
+2025-08-02 16:33:55,731 - downloader - WARNING - ✗ Failed: Consolidated IFSCA (Registration of Factors and Registration...
+2025-08-02 16:33:55,734 - downloader - ERROR - Network error downloading IFSCA (Fund Management) Regulations, 2025: 404 Client Error: Not Found for url: https://ifsca.gov.in/Docs/Regulations/2025/Fund_Management_Regulations_2025.pdf
+2025-08-02 16:33:55,735 - downloader - ERROR - Network error downloading IFSCA (KYC Registration Agency) Regulations, 2025: 404 Client Error: Not Found for url: https://ifsca.gov.in/Docs/Regulations/2025/KYC_Registration_Agency_Regulations_2025.pdf
+2025-08-02 16:33:55,737 - downloader - WARNING - ✗ Failed: IFSCA (Fund Management) Regulations, 2025...
+2025-08-02 16:33:55,737 - downloader - WARNING - ✗ Failed: IFSCA (KYC Registration Agency) Regulations, 2025...
+2025-08-02 16:33:55,761 - downloader - ERROR - Network error downloading IFSCA (Capital Market Intermediaries) Regulations, 2025: 404 Client Error: Not Found for url: https://ifsca.gov.in/Docs/Regulations/2025/CMI_Regulations_2025.pdf
+2025-08-02 16:33:55,763 - downloader - WARNING - ✗ Failed: IFSCA (Capital Market Intermediaries) Regulations, 2025...
+2025-08-02 16:33:55,764 - downloader - INFO - Download completed: 0/5 successful
+2025-08-02 16:33:55,764 - __main__ - WARNING - Failed to download 5 documents
+2025-08-02 16:33:55,768 - notifier - ERROR - Failed to send desktop notification: No usable implementation found!
+2025-08-02 16:33:55,768 - notifier - ERROR - Sent error notification: Failed to download 5 documents
+2025-08-02 16:34:54,489 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 16:34:54,489 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 16:34:54,490 - __main__ - INFO - Starting document check...
+2025-08-02 16:34:54,490 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 16:34:56,911 - scraper - DEBUG - Found 1 table(s) to examine
+2025-08-02 16:34:56,912 - scraper - DEBUG - Examining table 1
+2025-08-02 16:34:56,913 - scraper - DEBUG - Table 1 has 1 rows
+2025-08-02 16:34:56,913 - scraper - DEBUG - Table 1 header: sr.no.datetitleviewdownload
+2025-08-02 16:34:56,913 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 16:34:56,914 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 16:34:56,914 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 16:34:56,914 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 16:35:00,355 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 16:35:00,356 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 16:35:02,103 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 16:35:02,104 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 16:35:02,104 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 16:35:02,105 - __main__ - INFO - Found 8 documents on website
+2025-08-02 16:35:02,107 - storage - DEBUG - Found new document: Document(sr_no=1, title=Application form for BATF Regulations...)
+2025-08-02 16:35:02,107 - storage - DEBUG - Found new document: Document(sr_no=2, title=The application form for commencing Banking Busine...)
+2025-08-02 16:35:02,108 - storage - DEBUG - Found new document: Document(sr_no=3, title=The application form for commencing Banking Busine...)
+2025-08-02 16:35:02,108 - storage - DEBUG - Found new document: Document(sr_no=4, title=IFSCA Brochure...)
+2025-08-02 16:35:02,108 - storage - DEBUG - Found new document: Document(sr_no=5, title=IFSCA Brochure...)
+2025-08-02 16:35:02,108 - storage - DEBUG - Found new document: Document(sr_no=6, title=Application format for requests under IFSCA(Inform...)
+2025-08-02 16:35:02,109 - storage - DEBUG - Found new document: Document(sr_no=7, title=Application format for requests under IFSCA(Inform...)
+2025-08-02 16:35:02,109 - storage - DEBUG - Found new document: Document(sr_no=8, title=Application form for FME Registration under IFSCA ...)
+2025-08-02 16:35:02,109 - storage - INFO - Found 8 new documents out of 8 total
+2025-08-02 16:35:02,110 - __main__ - INFO - Found 8 new documents
+2025-08-02 16:35:02,110 - downloader - INFO - Starting download of 8 documents using 5 workers
+2025-08-02 16:35:02,112 - downloader - DEBUG - Downloading from: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7d4c33&fileName=Application form for BATF Regulations280620242255.docx
+2025-08-02 16:35:02,114 - downloader - DEBUG - Downloading from: https://ifsca.gov.in/Common/PreviewPdfFront?id=6b779629d8b45e05fb13e830ae7885c5&fileName=tha-ifsca-banking-handbook-gen-direction-version-3220720221507.pdf
+2025-08-02 16:35:02,118 - downloader - DEBUG - Downloading from: https://ifsca.gov.in/Common/PreviewPdfFront?id=6b779629d8b45e05fb13e830ae7885c5&fileName=tha-ifsca-banking-handbook-gen-direction-version-3220720221507.pdf
+2025-08-02 16:35:02,118 - downloader - DEBUG - Downloading from: https://ifsca.gov.in/Common/PreviewPdfFront?id=6b779629d8b45e05fb13e830ae77ea79&fileName=IFSCA_Brochure021220202055.pdf
+2025-08-02 16:35:02,126 - downloader - DEBUG - Downloading from: https://ifsca.gov.in/Common/PreviewPdfFront?id=6b779629d8b45e05fb13e830ae77ea79&fileName=IFSCA_Brochure021220202055.pdf
+2025-08-02 16:35:03,239 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7d4c33&fileName=Application form for BATF Regulations280620242255.docx
+2025-08-02 16:35:03,240 - downloader - WARNING - ✗ Failed: Application form for BATF Regulations...
+2025-08-02 16:35:03,240 - downloader - DEBUG - Downloading from: https://ifsca.gov.in/Common/PreviewPdfFront?id=6b779629d8b45e05fb13e830ae7ddfc6&fileName=Format for application under Informal Guidance Scheme010120251922.pdf
+2025-08-02 16:35:05,164 - downloader - DEBUG - Successfully downloaded 02-08-2025_3_The_application_form_for_commencing_Banking_Business_is_available_in_the_Banking_Handbook_on_General.pdf (940.4 KB)
+2025-08-02 16:35:05,164 - downloader - INFO - ✓ Downloaded: The application form for commencing Banking Business is avai...
+2025-08-02 16:35:05,165 - downloader - DEBUG - Downloading from: https://ifsca.gov.in/Common/PreviewPdfFront?id=6b779629d8b45e05fb13e830ae7ddfc6&fileName=Format for application under Informal Guidance Scheme010120251922.pdf
+2025-08-02 16:35:05,368 - downloader - DEBUG - Successfully downloaded 02-08-2025_2_The_application_form_for_commencing_Banking_Business_is_available_in_the_Banking_Handbook_on_General.pdf (940.4 KB)
+2025-08-02 16:35:05,369 - downloader - INFO - ✓ Downloaded: The application form for commencing Banking Business is avai...
+2025-08-02 16:35:05,370 - downloader - DEBUG - Downloading from: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7b6194&fileName=Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022080620231454.docx
+2025-08-02 16:35:05,461 - downloader - DEBUG - Successfully downloaded 02-08-2025_7_Application_format_for_requests_under_IFSCA(Informal_Guidance)_Scheme,_2024.pdf (335.6 KB)
+2025-08-02 16:35:05,462 - downloader - INFO - ✓ Downloaded: Application format for requests under IFSCA(Informal Guidanc...
+2025-08-02 16:35:05,644 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7b6194&fileName=Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022080620231454.docx
+2025-08-02 16:35:05,645 - downloader - WARNING - ✗ Failed: Application form for FME Registration under IFSCA (Fund Mana...
+2025-08-02 16:35:05,926 - downloader - DEBUG - Successfully downloaded 02-08-2025_4_IFSCA_Brochure.pdf (1.5 MB)
+2025-08-02 16:35:05,926 - downloader - INFO - ✓ Downloaded: IFSCA Brochure...
+2025-08-02 16:35:06,726 - downloader - DEBUG - Successfully downloaded 02-08-2025_5_IFSCA_Brochure.pdf (1.5 MB)
+2025-08-02 16:35:06,727 - downloader - INFO - ✓ Downloaded: IFSCA Brochure...
+2025-08-02 16:35:08,751 - downloader - DEBUG - Successfully downloaded 02-08-2025_6_Application_format_for_requests_under_IFSCA(Informal_Guidance)_Scheme,_2024.pdf (335.6 KB)
+2025-08-02 16:35:08,751 - downloader - INFO - ✓ Downloaded: Application format for requests under IFSCA(Informal Guidanc...
+2025-08-02 16:35:08,754 - downloader - INFO - Download completed: 6/8 successful
+2025-08-02 16:35:08,794 - storage - INFO - Added 6 documents to storage
+2025-08-02 16:35:08,794 - __main__ - INFO - Successfully downloaded 6 documents
+2025-08-02 16:35:08,814 - notifier - ERROR - Failed to send desktop notification: No usable implementation found!
+2025-08-02 16:35:08,815 - notifier - INFO - Sent notification for 6 new documents
+2025-08-02 16:35:08,815 - __main__ - WARNING - Failed to download 2 documents
+2025-08-02 16:35:08,816 - notifier - ERROR - Failed to send desktop notification: No usable implementation found!
+2025-08-02 16:35:08,816 - notifier - ERROR - Sent error notification: Failed to download 2 documents
+2025-08-02 16:35:35,613 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 16:35:35,614 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 16:35:35,614 - scheduler - INFO - Starting continuous monitoring (check every 24 hours)
+2025-08-02 16:35:35,614 - scheduler - INFO - Starting scheduled check at 2025-08-02 16:35:35.614484
+2025-08-02 16:35:37,949 - scraper - INFO - Website connection test successful
+2025-08-02 16:35:37,950 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 16:35:38,918 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 16:35:38,918 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 16:35:38,918 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 16:35:38,918 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 16:35:40,238 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 16:35:40,240 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 16:35:40,854 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 16:35:40,855 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 16:35:40,855 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 16:35:40,855 - scheduler - INFO - Found 8 documents on website
+2025-08-02 16:35:40,855 - storage - INFO - Found 2 new documents out of 8 total
+2025-08-02 16:35:40,855 - scheduler - INFO - Found 2 new documents
+2025-08-02 16:35:40,855 - downloader - INFO - Starting download of 2 documents using 5 workers
+2025-08-02 16:35:41,958 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7d4c33&fileName=Application form for BATF Regulations280620242255.docx
+2025-08-02 16:35:41,959 - downloader - WARNING - ✗ Failed: Application form for BATF Regulations...
+2025-08-02 16:35:41,962 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7b6194&fileName=Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022080620231454.docx
+2025-08-02 16:35:41,963 - downloader - WARNING - ✗ Failed: Application form for FME Registration under IFSCA (Fund Mana...
+2025-08-02 16:35:41,963 - downloader - INFO - Download completed: 0/2 successful
+2025-08-02 16:35:41,963 - scheduler - WARNING - Failed to download 2 documents
+2025-08-02 16:35:41,975 - notifier - ERROR - Failed to send desktop notification: No usable implementation found!
+2025-08-02 16:35:41,975 - notifier - ERROR - Sent error notification: Failed to download 2 documents
+2025-08-02 16:35:41,975 - scheduler - INFO - Check completed in 6.4 seconds
+2025-08-02 16:35:41,976 - scheduler - INFO - Next check scheduled in 24 hours
+2025-08-02 16:36:30,689 - scheduler - INFO - Received signal 15, initiating shutdown...
+2025-08-02 16:36:30,689 - scheduler - INFO - Stopping monitoring service...
+2025-08-02 16:36:30,689 - scheduler - INFO - Monitoring service stopped
+2025-08-02 16:36:30,822 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 16:36:30,823 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 16:36:30,823 - __main__ - INFO - Starting document check...
+2025-08-02 16:36:30,823 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 16:36:30,891 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 16:36:30,891 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 16:36:30,891 - __main__ - INFO - Starting document check...
+2025-08-02 16:36:30,891 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 16:36:31,123 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 16:36:31,124 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 16:36:31,124 - scheduler - INFO - Starting continuous monitoring (check every 24 hours)
+2025-08-02 16:36:31,124 - scheduler - INFO - Starting scheduled check at 2025-08-02 16:36:31.124602
+2025-08-02 16:36:33,153 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 16:36:33,153 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 16:36:33,153 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 16:36:33,154 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 16:36:33,207 - scraper - DEBUG - Found 1 table(s) to examine
+2025-08-02 16:36:33,207 - scraper - DEBUG - Examining table 1
+2025-08-02 16:36:33,207 - scraper - DEBUG - Table 1 has 1 rows
+2025-08-02 16:36:33,207 - scraper - DEBUG - Table 1 header: sr.no.datetitleviewdownload
+2025-08-02 16:36:33,207 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 16:36:33,207 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 16:36:33,208 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 16:36:33,208 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 16:36:33,389 - scraper - INFO - Website connection test successful
+2025-08-02 16:36:33,389 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 16:36:34,327 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 16:36:34,327 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 16:36:34,327 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 16:36:34,327 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 16:36:34,778 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 16:36:34,778 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 16:36:34,846 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 16:36:34,846 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 16:36:35,431 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 16:36:35,432 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 16:36:35,432 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 16:36:35,432 - __main__ - INFO - Found 8 documents on website
+2025-08-02 16:36:35,433 - storage - INFO - Found 2 new documents out of 8 total
+2025-08-02 16:36:35,433 - __main__ - INFO - Found 2 new documents
+2025-08-02 16:36:35,433 - downloader - INFO - Starting download of 2 documents using 5 workers
+2025-08-02 16:36:35,538 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 16:36:35,538 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 16:36:35,538 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 16:36:35,538 - __main__ - INFO - Found 8 documents on website
+2025-08-02 16:36:35,539 - storage - DEBUG - Found new document: Document(sr_no=1, title=Application form for BATF Regulations...)
+2025-08-02 16:36:35,539 - storage - DEBUG - Found new document: Document(sr_no=8, title=Application form for FME Registration under IFSCA ...)
+2025-08-02 16:36:35,539 - storage - INFO - Found 2 new documents out of 8 total
+2025-08-02 16:36:35,539 - __main__ - INFO - Found 2 new documents
+2025-08-02 16:36:35,539 - downloader - INFO - Starting download of 2 documents using 5 workers
+2025-08-02 16:36:35,540 - downloader - DEBUG - Downloading from: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7d4c33&fileName=Application form for BATF Regulations280620242255.docx
+2025-08-02 16:36:35,542 - downloader - DEBUG - Downloading from: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7b6194&fileName=Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022080620231454.docx
+2025-08-02 16:36:35,662 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 16:36:35,662 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 16:36:36,244 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 16:36:36,244 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 16:36:36,245 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 16:36:36,245 - scheduler - INFO - Found 8 documents on website
+2025-08-02 16:36:36,245 - storage - INFO - Found 2 new documents out of 8 total
+2025-08-02 16:36:36,245 - scheduler - INFO - Found 2 new documents
+2025-08-02 16:36:36,245 - downloader - INFO - Starting download of 2 documents using 5 workers
+2025-08-02 16:36:36,550 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7d4c33&fileName=Application form for BATF Regulations280620242255.docx
+2025-08-02 16:36:36,551 - downloader - WARNING - ✗ Failed: Application form for BATF Regulations...
+2025-08-02 16:36:36,575 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7b6194&fileName=Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022080620231454.docx
+2025-08-02 16:36:36,576 - downloader - WARNING - ✗ Failed: Application form for FME Registration under IFSCA (Fund Mana...
+2025-08-02 16:36:36,577 - downloader - INFO - Download completed: 0/2 successful
+2025-08-02 16:36:36,577 - __main__ - WARNING - Failed to download 2 documents
+2025-08-02 16:36:36,580 - notifier - ERROR - Failed to send desktop notification: No usable implementation found!
+2025-08-02 16:36:36,580 - notifier - ERROR - Sent error notification: Failed to download 2 documents
+2025-08-02 16:36:36,707 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7d4c33&fileName=Application form for BATF Regulations280620242255.docx
+2025-08-02 16:36:36,708 - downloader - WARNING - ✗ Failed: Application form for BATF Regulations...
+2025-08-02 16:36:36,725 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7b6194&fileName=Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022080620231454.docx
+2025-08-02 16:36:36,726 - downloader - WARNING - ✗ Failed: Application form for FME Registration under IFSCA (Fund Mana...
+2025-08-02 16:36:36,726 - downloader - INFO - Download completed: 0/2 successful
+2025-08-02 16:36:36,726 - __main__ - WARNING - Failed to download 2 documents
+2025-08-02 16:36:36,729 - notifier - ERROR - Failed to send desktop notification: No usable implementation found!
+2025-08-02 16:36:36,729 - notifier - ERROR - Sent error notification: Failed to download 2 documents
+2025-08-02 16:36:37,366 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7b6194&fileName=Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022080620231454.docx
+2025-08-02 16:36:37,366 - downloader - WARNING - ✗ Failed: Application form for FME Registration under IFSCA (Fund Mana...
+2025-08-02 16:36:37,369 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7d4c33&fileName=Application form for BATF Regulations280620242255.docx
+2025-08-02 16:36:37,370 - downloader - WARNING - ✗ Failed: Application form for BATF Regulations...
+2025-08-02 16:36:37,370 - downloader - INFO - Download completed: 0/2 successful
+2025-08-02 16:36:37,371 - scheduler - WARNING - Failed to download 2 documents
+2025-08-02 16:36:37,373 - notifier - ERROR - Failed to send desktop notification: No usable implementation found!
+2025-08-02 16:36:37,373 - notifier - ERROR - Sent error notification: Failed to download 2 documents
+2025-08-02 16:36:37,374 - scheduler - INFO - Check completed in 6.2 seconds
+2025-08-02 16:36:37,374 - scheduler - INFO - Next check scheduled in 24 hours
+2025-08-02 16:43:53,160 - scheduler - INFO - Received signal 15, initiating shutdown...
+2025-08-02 16:43:53,161 - scheduler - INFO - Stopping monitoring service...
+2025-08-02 16:43:53,161 - scheduler - INFO - Monitoring service stopped
+2025-08-02 16:43:53,662 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 16:43:53,663 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 16:43:53,663 - scheduler - INFO - Starting continuous monitoring (check every 24 hours)
+2025-08-02 16:43:53,663 - scheduler - INFO - Starting scheduled check at 2025-08-02 16:43:53.663808
+2025-08-02 16:43:54,322 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 16:43:54,323 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 16:43:54,323 - __main__ - INFO - Starting document check...
+2025-08-02 16:43:54,324 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 16:43:55,968 - scraper - INFO - Website connection test successful
+2025-08-02 16:43:55,968 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 16:43:56,754 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 16:43:56,754 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 16:43:56,755 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 16:43:56,755 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 16:43:56,954 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 16:43:56,955 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 16:43:56,955 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 16:43:56,955 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 16:43:58,291 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 16:43:58,291 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 16:43:58,437 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 16:43:58,437 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 16:43:58,872 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 16:43:58,872 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 16:43:58,872 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 16:43:58,872 - scheduler - INFO - Found 8 documents on website
+2025-08-02 16:43:58,873 - storage - INFO - Found 2 new documents out of 8 total
+2025-08-02 16:43:58,873 - scheduler - INFO - Found 2 new documents
+2025-08-02 16:43:58,873 - downloader - INFO - Starting download of 2 documents using 5 workers
+2025-08-02 16:43:59,344 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 16:43:59,345 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 16:43:59,345 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 16:43:59,345 - __main__ - INFO - Found 8 documents on website
+2025-08-02 16:43:59,347 - storage - INFO - Found 2 new documents out of 8 total
+2025-08-02 16:43:59,347 - __main__ - INFO - Found 2 new documents
+2025-08-02 16:43:59,347 - downloader - INFO - Starting download of 2 documents using 5 workers
+2025-08-02 16:43:59,958 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7d4c33&fileName=Application form for BATF Regulations280620242255.docx
+2025-08-02 16:43:59,959 - downloader - WARNING - ✗ Failed: Application form for BATF Regulations...
+2025-08-02 16:44:00,002 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7b6194&fileName=Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022080620231454.docx
+2025-08-02 16:44:00,003 - downloader - WARNING - ✗ Failed: Application form for FME Registration under IFSCA (Fund Mana...
+2025-08-02 16:44:00,003 - downloader - INFO - Download completed: 0/2 successful
+2025-08-02 16:44:00,003 - scheduler - WARNING - Failed to download 2 documents
+2025-08-02 16:44:00,010 - notifier - ERROR - Failed to send desktop notification: No usable implementation found!
+2025-08-02 16:44:00,010 - notifier - ERROR - Sent error notification: Failed to download 2 documents
+2025-08-02 16:44:00,010 - scheduler - INFO - Check completed in 6.3 seconds
+2025-08-02 16:44:00,010 - scheduler - INFO - Next check scheduled in 24 hours
+2025-08-02 16:44:00,447 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7b6194&fileName=Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022080620231454.docx
+2025-08-02 16:44:00,448 - downloader - WARNING - ✗ Failed: Application form for FME Registration under IFSCA (Fund Mana...
+2025-08-02 16:44:00,459 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7d4c33&fileName=Application form for BATF Regulations280620242255.docx
+2025-08-02 16:44:00,460 - downloader - WARNING - ✗ Failed: Application form for BATF Regulations...
+2025-08-02 16:44:00,461 - downloader - INFO - Download completed: 0/2 successful
+2025-08-02 16:44:00,461 - __main__ - WARNING - Failed to download 2 documents
+2025-08-02 16:44:00,476 - notifier - ERROR - Failed to send desktop notification: No usable implementation found!
+2025-08-02 16:44:00,476 - notifier - ERROR - Sent error notification: Failed to download 2 documents
+2025-08-02 17:02:36,418 - scheduler - INFO - Received signal 15, initiating shutdown...
+2025-08-02 17:02:36,423 - scheduler - INFO - Stopping monitoring service...
+2025-08-02 17:02:36,426 - scheduler - INFO - Monitoring service stopped
+2025-08-02 17:02:46,881 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 17:02:46,882 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 17:02:46,882 - __main__ - INFO - Starting document check...
+2025-08-02 17:02:46,883 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 17:02:49,222 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 17:02:49,223 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 17:02:49,223 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 17:02:49,224 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 17:02:50,808 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 17:02:50,808 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 17:02:51,400 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 17:02:51,409 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 17:02:51,410 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 17:02:51,410 - __main__ - INFO - Found 8 documents on website
+2025-08-02 17:02:51,411 - storage - INFO - Found 2 new documents out of 8 total
+2025-08-02 17:02:51,416 - __main__ - INFO - Found 2 new documents
+2025-08-02 17:02:51,416 - downloader - INFO - Starting download of 2 documents using 5 workers
+2025-08-02 17:02:52,534 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7d4c33&fileName=Application form for BATF Regulations280620242255.docx
+2025-08-02 17:02:52,535 - downloader - WARNING - ✗ Failed: Application form for BATF Regulations...
+2025-08-02 17:02:52,548 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7b6194&fileName=Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022080620231454.docx
+2025-08-02 17:02:52,549 - downloader - WARNING - ✗ Failed: Application form for FME Registration under IFSCA (Fund Mana...
+2025-08-02 17:02:52,550 - downloader - INFO - Download completed: 0/2 successful
+2025-08-02 17:02:52,550 - __main__ - WARNING - Failed to download 2 documents
+2025-08-02 17:02:52,563 - notifier - ERROR - Failed to send desktop notification: No usable implementation found!
+2025-08-02 17:02:52,563 - notifier - ERROR - Sent error notification: Failed to download 2 documents
+2025-08-02 17:02:56,505 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 17:02:56,506 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 17:02:56,506 - scheduler - INFO - Starting continuous monitoring (check every 24 hours)
+2025-08-02 17:02:56,506 - scheduler - INFO - Starting scheduled check at 2025-08-02 17:02:56.506438
+2025-08-02 17:02:58,943 - scraper - INFO - Website connection test successful
+2025-08-02 17:02:58,943 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 17:02:59,942 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 17:02:59,942 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 17:02:59,942 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 17:02:59,942 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 17:03:01,305 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 17:03:01,307 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 17:03:01,916 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 17:03:01,916 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 17:03:01,916 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 17:03:01,916 - scheduler - INFO - Found 8 documents on website
+2025-08-02 17:03:01,917 - storage - INFO - Found 2 new documents out of 8 total
+2025-08-02 17:03:01,917 - scheduler - INFO - Found 2 new documents
+2025-08-02 17:03:01,917 - downloader - INFO - Starting download of 2 documents using 5 workers
+2025-08-02 17:03:03,012 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7b6194&fileName=Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022080620231454.docx
+2025-08-02 17:03:03,013 - downloader - WARNING - ✗ Failed: Application form for FME Registration under IFSCA (Fund Mana...
+2025-08-02 17:03:03,044 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7d4c33&fileName=Application form for BATF Regulations280620242255.docx
+2025-08-02 17:03:03,044 - downloader - WARNING - ✗ Failed: Application form for BATF Regulations...
+2025-08-02 17:03:03,045 - downloader - INFO - Download completed: 0/2 successful
+2025-08-02 17:03:03,045 - scheduler - WARNING - Failed to download 2 documents
+2025-08-02 17:03:03,048 - notifier - ERROR - Failed to send desktop notification: No usable implementation found!
+2025-08-02 17:03:03,048 - notifier - ERROR - Sent error notification: Failed to download 2 documents
+2025-08-02 17:03:03,048 - scheduler - INFO - Check completed in 6.5 seconds
+2025-08-02 17:03:03,049 - scheduler - INFO - Next check scheduled in 24 hours
+2025-08-02 17:06:51,470 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 17:06:51,470 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 17:06:51,471 - __main__ - INFO - Starting document check...
+2025-08-02 17:06:51,471 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 17:06:51,545 - scheduler - INFO - Received signal 15, initiating shutdown...
+2025-08-02 17:06:51,545 - scheduler - INFO - Stopping monitoring service...
+2025-08-02 17:06:51,545 - scheduler - INFO - Monitoring service stopped
+2025-08-02 17:06:51,671 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 17:06:51,672 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 17:06:51,672 - __main__ - INFO - Starting document check...
+2025-08-02 17:06:51,672 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 17:06:51,965 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 17:06:51,965 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 17:06:51,965 - scheduler - INFO - Starting continuous monitoring (check every 24 hours)
+2025-08-02 17:06:51,965 - scheduler - INFO - Starting scheduled check at 2025-08-02 17:06:51.965977
+2025-08-02 17:06:53,888 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 17:06:53,888 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 17:06:53,889 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 17:06:53,889 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 17:06:54,286 - scraper - INFO - Website connection test successful
+2025-08-02 17:06:54,286 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 17:06:54,594 - scraper - DEBUG - Found 1 table(s) to examine
+2025-08-02 17:06:54,595 - scraper - DEBUG - Examining table 1
+2025-08-02 17:06:54,595 - scraper - DEBUG - Table 1 has 1 rows
+2025-08-02 17:06:54,595 - scraper - DEBUG - Table 1 header: sr.no.datetitleviewdownload
+2025-08-02 17:06:54,595 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 17:06:54,596 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 17:06:54,596 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 17:06:54,596 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 17:06:55,235 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 17:06:55,235 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 17:06:55,235 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 17:06:55,235 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 17:06:55,534 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 17:06:55,534 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 17:06:56,188 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 17:06:56,189 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 17:06:56,189 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 17:06:56,189 - __main__ - INFO - Found 8 documents on website
+2025-08-02 17:06:56,189 - storage - INFO - Found 2 new documents out of 8 total
+2025-08-02 17:06:56,189 - __main__ - INFO - Found 2 new documents
+2025-08-02 17:06:56,189 - downloader - INFO - Starting download of 2 documents using 5 workers
+2025-08-02 17:06:56,232 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 17:06:56,232 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 17:06:56,551 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 17:06:56,551 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 17:06:57,098 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 17:06:57,098 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 17:06:57,098 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 17:06:57,099 - __main__ - INFO - Found 8 documents on website
+2025-08-02 17:06:57,099 - storage - DEBUG - Found new document: Document(sr_no=1, title=Application form for BATF Regulations...)
+2025-08-02 17:06:57,099 - storage - DEBUG - Found new document: Document(sr_no=8, title=Application form for FME Registration under IFSCA ...)
+2025-08-02 17:06:57,099 - storage - INFO - Found 2 new documents out of 8 total
+2025-08-02 17:06:57,100 - __main__ - INFO - Found 2 new documents
+2025-08-02 17:06:57,100 - downloader - INFO - Starting download of 2 documents using 5 workers
+2025-08-02 17:06:57,100 - downloader - DEBUG - Downloading from: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7d4c33&fileName=Application form for BATF Regulations280620242255.docx
+2025-08-02 17:06:57,102 - downloader - DEBUG - Downloading from: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7b6194&fileName=Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022080620231454.docx
+2025-08-02 17:06:57,156 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 17:06:57,157 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 17:06:57,157 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 17:06:57,157 - scheduler - INFO - Found 8 documents on website
+2025-08-02 17:06:57,157 - storage - INFO - Found 2 new documents out of 8 total
+2025-08-02 17:06:57,157 - scheduler - INFO - Found 2 new documents
+2025-08-02 17:06:57,158 - downloader - INFO - Starting download of 2 documents using 5 workers
+2025-08-02 17:06:57,266 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7b6194&fileName=Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022080620231454.docx
+2025-08-02 17:06:57,266 - downloader - WARNING - ✗ Failed: Application form for FME Registration under IFSCA (Fund Mana...
+2025-08-02 17:06:57,292 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7d4c33&fileName=Application form for BATF Regulations280620242255.docx
+2025-08-02 17:06:57,293 - downloader - WARNING - ✗ Failed: Application form for BATF Regulations...
+2025-08-02 17:06:57,293 - downloader - INFO - Download completed: 0/2 successful
+2025-08-02 17:06:57,294 - __main__ - WARNING - Failed to download 2 documents
+2025-08-02 17:06:57,297 - notifier - ERROR - Failed to send desktop notification: No usable implementation found!
+2025-08-02 17:06:57,297 - notifier - ERROR - Sent error notification: Failed to download 2 documents
+2025-08-02 17:06:58,237 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7d4c33&fileName=Application form for BATF Regulations280620242255.docx
+2025-08-02 17:06:58,237 - downloader - WARNING - ✗ Failed: Application form for BATF Regulations...
+2025-08-02 17:06:58,240 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7b6194&fileName=Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022080620231454.docx
+2025-08-02 17:06:58,241 - downloader - WARNING - ✗ Failed: Application form for FME Registration under IFSCA (Fund Mana...
+2025-08-02 17:06:58,242 - downloader - INFO - Download completed: 0/2 successful
+2025-08-02 17:06:58,242 - __main__ - WARNING - Failed to download 2 documents
+2025-08-02 17:06:58,245 - notifier - ERROR - Failed to send desktop notification: No usable implementation found!
+2025-08-02 17:06:58,246 - notifier - ERROR - Sent error notification: Failed to download 2 documents
+2025-08-02 17:06:58,253 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7d4c33&fileName=Application form for BATF Regulations280620242255.docx
+2025-08-02 17:06:58,254 - downloader - WARNING - ✗ Failed: Application form for BATF Regulations...
+2025-08-02 17:06:58,270 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7b6194&fileName=Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022080620231454.docx
+2025-08-02 17:06:58,272 - downloader - WARNING - ✗ Failed: Application form for FME Registration under IFSCA (Fund Mana...
+2025-08-02 17:06:58,272 - downloader - INFO - Download completed: 0/2 successful
+2025-08-02 17:06:58,272 - scheduler - WARNING - Failed to download 2 documents
+2025-08-02 17:06:58,277 - notifier - ERROR - Failed to send desktop notification: No usable implementation found!
+2025-08-02 17:06:58,278 - notifier - ERROR - Sent error notification: Failed to download 2 documents
+2025-08-02 17:06:58,278 - scheduler - INFO - Check completed in 6.3 seconds
+2025-08-02 17:06:58,278 - scheduler - INFO - Next check scheduled in 24 hours
+2025-08-02 17:08:21,832 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 17:08:21,833 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 17:08:21,833 - __main__ - INFO - Starting document check...
+2025-08-02 17:08:21,833 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 17:08:21,887 - scheduler - INFO - Received signal 15, initiating shutdown...
+2025-08-02 17:08:21,887 - scheduler - INFO - Stopping monitoring service...
+2025-08-02 17:08:21,889 - scheduler - INFO - Monitoring service stopped
+2025-08-02 17:08:22,112 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 17:08:22,112 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 17:08:22,112 - __main__ - INFO - Starting document check...
+2025-08-02 17:08:22,113 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 17:08:22,339 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 17:08:22,339 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 17:08:22,339 - scheduler - INFO - Starting continuous monitoring (check every 24 hours)
+2025-08-02 17:08:22,340 - scheduler - INFO - Starting scheduled check at 2025-08-02 17:08:22.340093
+2025-08-02 17:08:24,195 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 17:08:24,195 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 17:08:24,196 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 17:08:24,196 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 17:08:24,427 - scraper - DEBUG - Found 1 table(s) to examine
+2025-08-02 17:08:24,427 - scraper - DEBUG - Examining table 1
+2025-08-02 17:08:24,427 - scraper - DEBUG - Table 1 has 1 rows
+2025-08-02 17:08:24,427 - scraper - DEBUG - Table 1 header: sr.no.datetitleviewdownload
+2025-08-02 17:08:24,427 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 17:08:24,427 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 17:08:24,428 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 17:08:24,428 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 17:08:24,834 - scraper - INFO - Website connection test successful
+2025-08-02 17:08:24,834 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 17:08:25,779 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 17:08:25,779 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 17:08:25,843 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 17:08:25,843 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 17:08:25,843 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 17:08:25,843 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 17:08:25,995 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 17:08:25,995 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 17:08:26,612 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 17:08:26,612 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 17:08:26,612 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 17:08:26,612 - __main__ - INFO - Found 8 documents on website
+2025-08-02 17:08:26,612 - storage - DEBUG - Found new document: Document(sr_no=1, title=Application form for BATF Regulations...)
+2025-08-02 17:08:26,612 - storage - DEBUG - Found new document: Document(sr_no=8, title=Application form for FME Registration under IFSCA ...)
+2025-08-02 17:08:26,612 - storage - INFO - Found 2 new documents out of 8 total
+2025-08-02 17:08:26,613 - __main__ - INFO - Found 2 new documents
+2025-08-02 17:08:26,613 - downloader - INFO - Starting download of 2 documents using 5 workers
+2025-08-02 17:08:26,613 - downloader - DEBUG - Downloading from: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7d4c33&fileName=Application form for BATF Regulations280620242255.docx
+2025-08-02 17:08:26,615 - downloader - DEBUG - Downloading from: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7b6194&fileName=Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022080620231454.docx
+2025-08-02 17:08:26,640 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 17:08:26,640 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 17:08:26,640 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 17:08:26,640 - __main__ - INFO - Found 8 documents on website
+2025-08-02 17:08:26,641 - storage - INFO - Found 2 new documents out of 8 total
+2025-08-02 17:08:26,641 - __main__ - INFO - Found 2 new documents
+2025-08-02 17:08:26,641 - downloader - INFO - Starting download of 2 documents using 5 workers
+2025-08-02 17:08:27,276 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 17:08:27,276 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 17:08:27,696 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7d4c33&fileName=Application form for BATF Regulations280620242255.docx
+2025-08-02 17:08:27,697 - downloader - WARNING - ✗ Failed: Application form for BATF Regulations...
+2025-08-02 17:08:27,705 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7b6194&fileName=Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022080620231454.docx
+2025-08-02 17:08:27,706 - downloader - WARNING - ✗ Failed: Application form for FME Registration under IFSCA (Fund Mana...
+2025-08-02 17:08:27,708 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7b6194&fileName=Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022080620231454.docx
+2025-08-02 17:08:27,709 - downloader - WARNING - ✗ Failed: Application form for FME Registration under IFSCA (Fund Mana...
+2025-08-02 17:08:27,709 - downloader - INFO - Download completed: 0/2 successful
+2025-08-02 17:08:27,709 - __main__ - WARNING - Failed to download 2 documents
+2025-08-02 17:08:27,712 - notifier - ERROR - Failed to send desktop notification: No usable implementation found!
+2025-08-02 17:08:27,712 - notifier - ERROR - Sent error notification: Failed to download 2 documents
+2025-08-02 17:08:27,790 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7d4c33&fileName=Application form for BATF Regulations280620242255.docx
+2025-08-02 17:08:27,791 - downloader - WARNING - ✗ Failed: Application form for BATF Regulations...
+2025-08-02 17:08:27,791 - downloader - INFO - Download completed: 0/2 successful
+2025-08-02 17:08:27,791 - __main__ - WARNING - Failed to download 2 documents
+2025-08-02 17:08:27,794 - notifier - ERROR - Failed to send desktop notification: No usable implementation found!
+2025-08-02 17:08:27,794 - notifier - ERROR - Sent error notification: Failed to download 2 documents
+2025-08-02 17:08:27,909 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 17:08:27,909 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 17:08:27,909 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 17:08:27,909 - scheduler - INFO - Found 8 documents on website
+2025-08-02 17:08:27,909 - storage - INFO - Found 2 new documents out of 8 total
+2025-08-02 17:08:27,909 - scheduler - INFO - Found 2 new documents
+2025-08-02 17:08:27,910 - downloader - INFO - Starting download of 2 documents using 5 workers
+2025-08-02 17:08:29,001 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7b6194&fileName=Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022080620231454.docx
+2025-08-02 17:08:29,001 - downloader - WARNING - ✗ Failed: Application form for FME Registration under IFSCA (Fund Mana...
+2025-08-02 17:08:29,009 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7d4c33&fileName=Application form for BATF Regulations280620242255.docx
+2025-08-02 17:08:29,010 - downloader - WARNING - ✗ Failed: Application form for BATF Regulations...
+2025-08-02 17:08:29,010 - downloader - INFO - Download completed: 0/2 successful
+2025-08-02 17:08:29,010 - scheduler - WARNING - Failed to download 2 documents
+2025-08-02 17:08:29,013 - notifier - ERROR - Failed to send desktop notification: No usable implementation found!
+2025-08-02 17:08:29,013 - notifier - ERROR - Sent error notification: Failed to download 2 documents
+2025-08-02 17:08:29,013 - scheduler - INFO - Check completed in 6.7 seconds
+2025-08-02 17:08:29,013 - scheduler - INFO - Next check scheduled in 24 hours
+2025-08-02 17:12:39,032 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 17:12:39,033 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 17:12:39,033 - __main__ - INFO - Starting document check...
+2025-08-02 17:12:39,033 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 17:12:39,062 - scheduler - INFO - Received signal 15, initiating shutdown...
+2025-08-02 17:12:39,062 - scheduler - INFO - Stopping monitoring service...
+2025-08-02 17:12:39,062 - scheduler - INFO - Monitoring service stopped
+2025-08-02 17:12:39,284 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 17:12:39,284 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 17:12:39,285 - __main__ - INFO - Starting document check...
+2025-08-02 17:12:39,285 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 17:12:39,464 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 17:12:39,464 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 17:12:39,464 - scheduler - INFO - Starting continuous monitoring (check every 24 hours)
+2025-08-02 17:12:39,464 - scheduler - INFO - Starting scheduled check at 2025-08-02 17:12:39.464957
+2025-08-02 17:12:41,457 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 17:12:41,457 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 17:12:41,457 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 17:12:41,457 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 17:12:41,708 - scraper - DEBUG - Found 1 table(s) to examine
+2025-08-02 17:12:41,708 - scraper - DEBUG - Examining table 1
+2025-08-02 17:12:41,708 - scraper - DEBUG - Table 1 has 1 rows
+2025-08-02 17:12:41,709 - scraper - DEBUG - Table 1 header: sr.no.datetitleviewdownload
+2025-08-02 17:12:41,709 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 17:12:41,709 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 17:12:41,709 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 17:12:41,709 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 17:12:41,933 - scraper - INFO - Website connection test successful
+2025-08-02 17:12:41,933 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 17:12:42,927 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 17:12:42,927 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 17:12:42,927 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 17:12:42,927 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 17:12:43,320 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 17:12:43,320 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 17:12:43,375 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 17:12:43,375 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 17:12:43,944 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 17:12:43,944 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 17:12:43,944 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 17:12:43,944 - __main__ - INFO - Found 8 documents on website
+2025-08-02 17:12:43,945 - storage - DEBUG - Found new document: Document(sr_no=1, title=Application form for BATF Regulations...)
+2025-08-02 17:12:43,945 - storage - DEBUG - Found new document: Document(sr_no=8, title=Application form for FME Registration under IFSCA ...)
+2025-08-02 17:12:43,945 - storage - INFO - Found 2 new documents out of 8 total
+2025-08-02 17:12:43,945 - __main__ - INFO - Found 2 new documents
+2025-08-02 17:12:43,945 - downloader - INFO - Starting download of 2 documents using 5 workers
+2025-08-02 17:12:43,946 - downloader - DEBUG - Downloading from: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7d4c33&fileName=Application form for BATF Regulations280620242255.docx
+2025-08-02 17:12:43,947 - downloader - DEBUG - Downloading from: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7b6194&fileName=Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022080620231454.docx
+2025-08-02 17:12:44,285 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 17:12:44,285 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 17:12:44,289 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 17:12:44,289 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 17:12:44,289 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 17:12:44,289 - __main__ - INFO - Found 8 documents on website
+2025-08-02 17:12:44,290 - storage - INFO - Found 2 new documents out of 8 total
+2025-08-02 17:12:44,290 - __main__ - INFO - Found 2 new documents
+2025-08-02 17:12:44,290 - downloader - INFO - Starting download of 2 documents using 5 workers
+2025-08-02 17:12:44,889 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 17:12:44,890 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 17:12:44,890 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 17:12:44,890 - scheduler - INFO - Found 8 documents on website
+2025-08-02 17:12:44,890 - storage - INFO - Found 2 new documents out of 8 total
+2025-08-02 17:12:44,891 - scheduler - INFO - Found 2 new documents
+2025-08-02 17:12:44,891 - downloader - INFO - Starting download of 2 documents using 5 workers
+2025-08-02 17:12:45,043 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7b6194&fileName=Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022080620231454.docx
+2025-08-02 17:12:45,045 - downloader - WARNING - ✗ Failed: Application form for FME Registration under IFSCA (Fund Mana...
+2025-08-02 17:12:45,434 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7d4c33&fileName=Application form for BATF Regulations280620242255.docx
+2025-08-02 17:12:45,435 - downloader - WARNING - ✗ Failed: Application form for BATF Regulations...
+2025-08-02 17:12:45,512 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7b6194&fileName=Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022080620231454.docx
+2025-08-02 17:12:45,512 - downloader - WARNING - ✗ Failed: Application form for FME Registration under IFSCA (Fund Mana...
+2025-08-02 17:12:45,513 - downloader - INFO - Download completed: 0/2 successful
+2025-08-02 17:12:45,513 - __main__ - WARNING - Failed to download 2 documents
+2025-08-02 17:12:45,516 - notifier - ERROR - Failed to send desktop notification: No usable implementation found!
+2025-08-02 17:12:45,516 - notifier - ERROR - Sent error notification: Failed to download 2 documents
+2025-08-02 17:12:45,871 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7d4c33&fileName=Application form for BATF Regulations280620242255.docx
+2025-08-02 17:12:45,872 - downloader - WARNING - ✗ Failed: Application form for BATF Regulations...
+2025-08-02 17:12:45,872 - downloader - INFO - Download completed: 0/2 successful
+2025-08-02 17:12:45,873 - __main__ - WARNING - Failed to download 2 documents
+2025-08-02 17:12:45,876 - notifier - ERROR - Failed to send desktop notification: No usable implementation found!
+2025-08-02 17:12:45,876 - notifier - ERROR - Sent error notification: Failed to download 2 documents
+2025-08-02 17:12:46,012 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7b6194&fileName=Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022080620231454.docx
+2025-08-02 17:12:46,012 - downloader - WARNING - ✗ Failed: Application form for FME Registration under IFSCA (Fund Mana...
+2025-08-02 17:12:46,064 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7d4c33&fileName=Application form for BATF Regulations280620242255.docx
+2025-08-02 17:12:46,065 - downloader - WARNING - ✗ Failed: Application form for BATF Regulations...
+2025-08-02 17:12:46,065 - downloader - INFO - Download completed: 0/2 successful
+2025-08-02 17:12:46,065 - scheduler - WARNING - Failed to download 2 documents
+2025-08-02 17:12:46,068 - notifier - ERROR - Failed to send desktop notification: No usable implementation found!
+2025-08-02 17:12:46,068 - notifier - ERROR - Sent error notification: Failed to download 2 documents
+2025-08-02 17:12:46,068 - scheduler - INFO - Check completed in 6.6 seconds
+2025-08-02 17:12:46,069 - scheduler - INFO - Next check scheduled in 24 hours
+2025-08-02 17:12:48,937 - __main__ - INFO - Starting comprehensive IFSCA document download
+2025-08-02 17:12:48,940 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 17:12:48,941 - enhanced_downloader - INFO - Starting comprehensive document download
+2025-08-02 17:12:48,941 - enhanced_downloader - INFO - Scraping IFSCA website for all documents
+2025-08-02 17:12:48,941 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 17:12:51,373 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 17:12:51,374 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 17:12:51,374 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 17:12:51,374 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 17:12:53,276 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 17:12:53,282 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 17:12:54,176 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 17:12:54,176 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 17:12:54,176 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 17:12:54,176 - enhanced_downloader - INFO - Found 8 documents on website
+2025-08-02 17:12:54,177 - storage - INFO - Found 2 new documents out of 8 total
+2025-08-02 17:12:54,178 - enhanced_downloader - INFO - Downloading 2 documents
+2025-08-02 17:12:54,179 - downloader - INFO - Starting download of 2 documents using 5 workers
+2025-08-02 17:12:55,296 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7b6194&fileName=Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022080620231454.docx
+2025-08-02 17:12:55,298 - downloader - WARNING - ✗ Failed: Application form for FME Registration under IFSCA (Fund Mana...
+2025-08-02 17:12:55,316 - downloader - WARNING - URL does not appear to serve PDF content: https://ifsca.gov.in/Common/DownloadFileReport?id=6b779629d8b45e05fb13e830ae7d4c33&fileName=Application form for BATF Regulations280620242255.docx
+2025-08-02 17:12:55,319 - downloader - WARNING - ✗ Failed: Application form for BATF Regulations...
+2025-08-02 17:12:55,321 - downloader - INFO - Download completed: 0/2 successful
+2025-08-02 17:12:55,322 - enhanced_downloader - WARNING - Failed to download 2 documents:
+2025-08-02 17:12:55,322 - enhanced_downloader - WARNING -   - Application form for FME Registration under IFSCA (Fund Management ) Regulations, 2022
+2025-08-02 17:12:55,322 - enhanced_downloader - WARNING -   - Application form for BATF Regulations
+2025-08-02 17:12:55,404 - storage - INFO - Added 8 documents to storage
+2025-08-02 17:12:55,404 - enhanced_downloader - INFO - Generating Excel report
+2025-08-02 17:12:56,283 - excel_reporter - INFO - Excel report generated: reports/IFSCA_Download_Report_20250802_171255.xlsx
+2025-08-02 17:12:56,284 - enhanced_downloader - INFO - Download completed: 0/2 successful
+2025-08-02 17:12:56,285 - enhanced_downloader - INFO - Excel report generated: reports/IFSCA_Download_Report_20250802_171255.xlsx
+2025-08-02 17:12:56,288 - __main__ - INFO - Comprehensive download completed successfully
+2025-08-02 17:13:14,316 - scheduler - INFO - Received signal 15, initiating shutdown...
+2025-08-02 17:13:14,318 - scheduler - INFO - Stopping monitoring service...
+2025-08-02 17:13:14,320 - scheduler - INFO - Monitoring service stopped
+2025-08-02 17:13:14,447 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 17:13:14,449 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 17:13:14,450 - __main__ - INFO - Starting document check...
+2025-08-02 17:13:14,451 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 17:13:14,802 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 17:13:14,802 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 17:13:14,803 - __main__ - INFO - Starting document check...
+2025-08-02 17:13:14,803 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 17:13:15,075 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 17:13:15,076 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 17:13:15,076 - scheduler - INFO - Starting continuous monitoring (check every 24 hours)
+2025-08-02 17:13:15,077 - scheduler - INFO - Starting scheduled check at 2025-08-02 17:13:15.076699
+2025-08-02 17:13:16,854 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 17:13:16,855 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 17:13:16,855 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 17:13:16,855 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 17:13:17,141 - scraper - DEBUG - Found 1 table(s) to examine
+2025-08-02 17:13:17,141 - scraper - DEBUG - Examining table 1
+2025-08-02 17:13:17,141 - scraper - DEBUG - Table 1 has 1 rows
+2025-08-02 17:13:17,141 - scraper - DEBUG - Table 1 header: sr.no.datetitleviewdownload
+2025-08-02 17:13:17,141 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 17:13:17,141 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 17:13:17,141 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 17:13:17,141 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 17:13:17,417 - scraper - INFO - Website connection test successful
+2025-08-02 17:13:17,417 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 17:13:18,373 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 17:13:18,373 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 17:13:18,373 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 17:13:18,373 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 17:13:18,494 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 17:13:18,494 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 17:13:19,009 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 17:13:19,011 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 17:13:19,128 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 17:13:19,128 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 17:13:19,128 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 17:13:19,128 - __main__ - INFO - Found 8 documents on website
+2025-08-02 17:13:19,129 - storage - INFO - Found 0 new documents out of 8 total
+2025-08-02 17:13:19,129 - __main__ - INFO - Found 0 new documents
+2025-08-02 17:13:19,129 - __main__ - INFO - No new documents found
+2025-08-02 17:13:19,756 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 17:13:19,757 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 17:13:19,895 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 17:13:19,895 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 17:13:19,895 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 17:13:19,895 - __main__ - INFO - Found 8 documents on website
+2025-08-02 17:13:19,896 - storage - INFO - Found 0 new documents out of 8 total
+2025-08-02 17:13:19,896 - __main__ - INFO - Found 0 new documents
+2025-08-02 17:13:19,896 - __main__ - INFO - No new documents found
+2025-08-02 17:13:20,363 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 17:13:20,363 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 17:13:20,363 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 17:13:20,363 - scheduler - INFO - Found 8 documents on website
+2025-08-02 17:13:20,364 - storage - INFO - Found 0 new documents out of 8 total
+2025-08-02 17:13:20,364 - scheduler - INFO - No new documents found
+2025-08-02 17:13:20,364 - scheduler - INFO - Check completed in 5.3 seconds
+2025-08-02 17:13:20,364 - scheduler - INFO - Next check scheduled in 24 hours
+2025-08-02 17:15:39,709 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 17:15:39,711 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 17:15:39,711 - __main__ - INFO - Starting document check...
+2025-08-02 17:15:39,711 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 17:15:39,836 - scheduler - INFO - Received signal 15, initiating shutdown...
+2025-08-02 17:15:39,837 - scheduler - INFO - Stopping monitoring service...
+2025-08-02 17:15:39,837 - scheduler - INFO - Monitoring service stopped
+2025-08-02 17:15:39,941 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 17:15:39,941 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 17:15:39,941 - __main__ - INFO - Starting document check...
+2025-08-02 17:15:39,941 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 17:15:40,238 - storage - INFO - Database initialized at data/documents.db
+2025-08-02 17:15:40,239 - __main__ - INFO - Starting IFSCA Regulations PDF Monitor
+2025-08-02 17:15:40,239 - scheduler - INFO - Starting continuous monitoring (check every 24 hours)
+2025-08-02 17:15:40,239 - scheduler - INFO - Starting scheduled check at 2025-08-02 17:15:40.239284
+2025-08-02 17:15:42,423 - scraper - DEBUG - Found 1 table(s) to examine
+2025-08-02 17:15:42,424 - scraper - DEBUG - Examining table 1
+2025-08-02 17:15:42,424 - scraper - DEBUG - Table 1 has 1 rows
+2025-08-02 17:15:42,424 - scraper - DEBUG - Table 1 header: sr.no.datetitleviewdownload
+2025-08-02 17:15:42,424 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 17:15:42,424 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 17:15:42,424 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 17:15:42,425 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 17:15:42,505 - scraper - INFO - Website connection test successful
+2025-08-02 17:15:42,505 - scraper - INFO - Scraping documents from https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=
+2025-08-02 17:15:43,305 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 17:15:43,305 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 17:15:43,305 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 17:15:43,305 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 17:15:43,491 - scraper - INFO - Found regulations table (table 1)
+2025-08-02 17:15:43,491 - scraper - INFO - Parsed 0 documents from tables
+2025-08-02 17:15:43,491 - scraper - INFO - Standard parsing found no documents, trying enhanced methods
+2025-08-02 17:15:43,492 - scraper - INFO - Attempting enhanced scraping methods
+2025-08-02 17:15:44,143 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 17:15:44,143 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 17:15:44,876 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 17:15:44,877 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 17:15:45,071 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 17:15:45,071 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 17:15:45,071 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 17:15:45,071 - __main__ - INFO - Found 8 documents on website
+2025-08-02 17:15:45,072 - storage - INFO - Found 0 new documents out of 8 total
+2025-08-02 17:15:45,072 - __main__ - INFO - Found 0 new documents
+2025-08-02 17:15:45,072 - __main__ - INFO - No new documents found
+2025-08-02 17:15:45,533 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 17:15:45,533 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 17:15:45,533 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 17:15:45,534 - scheduler - INFO - Found 8 documents on website
+2025-08-02 17:15:45,534 - storage - INFO - Found 0 new documents out of 8 total
+2025-08-02 17:15:45,534 - scheduler - INFO - No new documents found
+2025-08-02 17:15:45,534 - scheduler - INFO - Check completed in 5.3 seconds
+2025-08-02 17:15:45,534 - scheduler - INFO - Next check scheduled in 24 hours
+2025-08-02 17:15:47,003 - scraper - WARNING - Dynamic content loading failed, using fallback approach
+2025-08-02 17:15:47,003 - scraper - INFO - Scanning IFSCA website for actual PDF documents
+2025-08-02 17:15:48,938 - scraper - INFO - Found 8 real PDF documents from downloads page
+2025-08-02 17:15:48,938 - scraper - INFO - Found 8 real documents from downloads page
+2025-08-02 17:15:48,938 - scraper - INFO - Successfully scraped 8 documents
+2025-08-02 17:15:48,938 - __main__ - INFO - Found 8 documents on website
+2025-08-02 17:15:48,939 - storage - INFO - Found 0 new documents out of 8 total
+2025-08-02 17:15:48,939 - __main__ - INFO - Found 0 new documents
+2025-08-02 17:15:48,939 - __main__ - INFO - No new documents found
