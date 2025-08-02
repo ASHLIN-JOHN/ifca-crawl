@@ -23,6 +23,10 @@ args = "main"
 task = "workflow.run"
 args = "IFSCA Continuous Monitor"
 
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "IFSCA Web App"
+
 [[workflows.workflow]]
 name = "IFSCA Monitor"
 author = "agent"
@@ -46,3 +50,16 @@ author = "agent"
 [[workflows.workflow.tasks]]
 task = "shell.exec"
 args = "python main.py --log-level INFO"
+
+[[workflows.workflow]]
+name = "IFSCA Web App"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "python web_app.py"
+waitForPort = 5000
+
+[[ports]]
+localPort = 5000
+externalPort = 80
